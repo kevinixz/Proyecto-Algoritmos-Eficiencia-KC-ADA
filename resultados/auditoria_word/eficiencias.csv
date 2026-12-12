@@ -1,0 +1,23 @@
+Familia,Método,Límite B,Consultas,Ahorro,Hojas consultadas,Tiempo (ms),Aciertos /150,Reserva /150,Óptimos /5
+por_categoria,Enumeración,576000,576000,0.00 %,3840,813.26,48,30,5/5
+por_categoria,BT genérico,576000,576000,0.00 %,3840,818.32,48,30,5/5
+por_categoria,BT estructural,576000,1800,99.69 %,12,252.70,48,30,5/5
+por_categoria,Halving,576000,31380,94.55 %,3840,44.58,46,26,0/5
+por_categoria,Coordenadas,576000,5700,99.01 %,38,7.24,48,30,5/5
+por_categoria,Uniforme,30720,30720,94.67 %,3840,39.34,31,28,0/5
+por_categoria,Aleatorio,30720,30600,94.69 %,204,41.12,43,32,1/5
+por_categoria,Halving pareado,30720,30720,94.67 %,3840,40.11,43,29,0/5
+por_categoria,UCB1,30720,30720,94.67 %,3840,191.53,29,31,0/5
+por_categoria,Búsqueda en haz,30720,30720,94.67 %,240,41.98,46,28,3/5
+por_categoria,Genético,30720,30720,94.67 %,240,54.92,46,28,3/5
+independiente,Enumeración,576000,576000,0.00 %,3840,833.57,2,0,5/5
+independiente,BT genérico,576000,576000,0.00 %,3840,835.59,2,0,5/5
+independiente,BT estructural,576000,450,99.92 %,3,23.36,2,0,5/5
+independiente,Halving,576000,31380,94.55 %,3840,43.18,1,0,0/5
+independiente,Coordenadas,576000,3450,99.40 %,23,4.81,1,0,0/5
+independiente,Uniforme,30720,30720,94.67 %,3840,39.81,1,0,1/5
+independiente,Aleatorio,30720,30600,94.69 %,204,36.03,1,0,0/5
+independiente,Halving pareado,30720,30720,94.67 %,3840,38.78,1,0,0/5
+independiente,UCB1,30720,30720,94.67 %,3840,156.17,1,0,1/5
+independiente,Búsqueda en haz,30720,30720,94.67 %,240,46.06,1,0,0/5
+independiente,Genético,30720,30720,94.67 %,240,48.55,1,0,0/5

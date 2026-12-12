@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#202124">Mediana de tiempo por tamaño N en escala logarítmica</text>
+<line x1="110" y1="70" x2="110" y2="420" stroke="#444746" stroke-width="2"/>
+<line x1="110" y1="420" x2="870" y2="420" stroke="#444746" stroke-width="2"/>
+<line x1="110" y1="490.55" x2="870" y2="490.55" stroke="#dadce0" stroke-width="1"/>
+<text x="98" y="495.55" text-anchor="end" font-family="Arial" font-size="12" fill="#5f6368">1.00e-05</text>
+<line x1="110" y1="381.58" x2="870" y2="381.58" stroke="#dadce0" stroke-width="1"/>
+<text x="98" y="386.58" text-anchor="end" font-family="Arial" font-size="12" fill="#5f6368">1.00e-04</text>
+<line x1="110" y1="272.61" x2="870" y2="272.61" stroke="#dadce0" stroke-width="1"/>
+<text x="98" y="277.61" text-anchor="end" font-family="Arial" font-size="12" fill="#5f6368">1.00e-03</text>
+<line x1="110" y1="163.65" x2="870" y2="163.65" stroke="#dadce0" stroke-width="1"/>
+<text x="98" y="168.65" text-anchor="end" font-family="Arial" font-size="12" fill="#5f6368">0.010</text>
+<line x1="110" y1="54.68" x2="870" y2="54.68" stroke="#dadce0" stroke-width="1"/>
+<text x="98" y="59.68" text-anchor="end" font-family="Arial" font-size="12" fill="#5f6368">0.100</text>
+<text x="110.00" y="446" text-anchor="middle" font-family="Arial" font-size="12" fill="#202124">N=32</text>
+<text x="300.00" y="446" text-anchor="middle" font-family="Arial" font-size="12" fill="#202124">N=243</text>
+<text x="490.00" y="446" text-anchor="middle" font-family="Arial" font-size="12" fill="#202124">N=1024</text>
+<text x="680.00" y="446" text-anchor="middle" font-family="Arial" font-size="12" fill="#202124">N=3125</text>
+<text x="870.00" y="446" text-anchor="middle" font-family="Arial" font-size="12" fill="#202124">N=7776</text>
+<text x="490.0" y="470" text-anchor="middle" font-family="Arial" font-size="14" fill="#202124">Tamaño del espacio de configuraciones</text>
+<text x="28" y="245.0" text-anchor="middle" font-family="Arial" font-size="14" fill="#202124" transform="rotate(-90 28 245.0)">Tiempo en segundos (escala logarítmica)</text>
+<polyline points="110.00,362.08 300.00,265.75 490.00,190.36 680.00,137.20 870.00,94.14" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<circle cx="110.00" cy="362.08" r="5" fill="#1f77b4"/>
+<circle cx="300.00" cy="265.75" r="5" fill="#1f77b4"/>
+<circle cx="490.00" cy="190.36" r="5" fill="#1f77b4"/>
+<circle cx="680.00" cy="137.20" r="5" fill="#1f77b4"/>
+<circle cx="870.00" cy="94.14" r="5" fill="#1f77b4"/>
+<polyline points="110.00,385.17 300.00,367.59 490.00,355.59 680.00,346.64 870.00,336.59" fill="none" stroke="#d62728" stroke-width="3"/>
+<circle cx="110.00" cy="385.17" r="5" fill="#d62728"/>
+<circle cx="300.00" cy="367.59" r="5" fill="#d62728"/>
+<circle cx="490.00" cy="355.59" r="5" fill="#d62728"/>
+<circle cx="680.00" cy="346.64" r="5" fill="#d62728"/>
+<circle cx="870.00" cy="336.59" r="5" fill="#d62728"/>
+<polyline points="110.00,395.86 300.00,307.36 490.00,233.80 680.00,181.88 870.00,139.30" fill="none" stroke="#2ca02c" stroke-width="3"/>
+<circle cx="110.00" cy="395.86" r="5" fill="#2ca02c"/>
+<circle cx="300.00" cy="307.36" r="5" fill="#2ca02c"/>
+<circle cx="490.00" cy="233.80" r="5" fill="#2ca02c"/>
+<circle cx="680.00" cy="181.88" r="5" fill="#2ca02c"/>
+<circle cx="870.00" cy="139.30" r="5" fill="#2ca02c"/>
+<polyline points="110.00,383.41 300.00,385.19 490.00,369.49 680.00,357.43 870.00,346.85" fill="none" stroke="#9467bd" stroke-width="3"/>
+<circle cx="110.00" cy="383.41" r="5" fill="#9467bd"/>
+<circle cx="300.00" cy="385.19" r="5" fill="#9467bd"/>
+<circle cx="490.00" cy="369.49" r="5" fill="#9467bd"/>
+<circle cx="680.00" cy="357.43" r="5" fill="#9467bd"/>
+<circle cx="870.00" cy="346.85" r="5" fill="#9467bd"/>
+<line x1="110" y1="500" x2="136" y2="500" stroke="#1f77b4" stroke-width="4"/>
+<text x="144" y="505" font-family="Arial" font-size="13" fill="#202124">Enumeración</text>
+<line x1="235.2" y1="500" x2="261.2" y2="500" stroke="#d62728" stroke-width="4"/>
+<text x="269.2" y="505" font-family="Arial" font-size="13" fill="#202124">Backtracking</text>
+<line x1="367.6" y1="500" x2="393.6" y2="500" stroke="#2ca02c" stroke-width="4"/>
+<text x="401.6" y="505" font-family="Arial" font-size="13" fill="#202124">Successive Halving</text>
+<line x1="543.2" y1="500" x2="569.2" y2="500" stroke="#9467bd" stroke-width="4"/>
+<text x="577.2" y="505" font-family="Arial" font-size="13" fill="#202124">Coordenadas</text>
+</svg>

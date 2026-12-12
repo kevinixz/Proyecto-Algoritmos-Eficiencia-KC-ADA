@@ -1,0 +1,29 @@
+{
+  "version": "textual-v1",
+  "semilla": 2026,
+  "modelo": "gemma3:4b",
+  "candidatos": [
+    0,
+    499626
+  ],
+  "preguntas_busqueda": [
+    "Q000",
+    "Q001"
+  ],
+  "preguntas_reservadas": [
+    "Q024",
+    "Q025"
+  ],
+  "presupuesto": 6,
+  "consultas_planificadas": 6,
+  "estado": "completo",
+  "ganador": 0,
+  "aciertos_busqueda": {
+    "0": 2,
+    "499626": 0
+  },
+  "precision_busqueda": 1.0,
+  "precision_reservada": 0.0,
+  "consultas_intentadas": 6,
+  "llamadas": "llamadas_20261204T202325215388Z.jsonl"
+}

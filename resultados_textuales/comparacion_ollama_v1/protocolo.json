@@ -1,0 +1,36 @@
+{
+  "version": "textual-v1",
+  "modelo": "gemma3:4b",
+  "digest": "a2af6cc3eb7fa8be8504abaf9b04e88f17a119ec3f04a3addf55f92841195f5a",
+  "cuantizacion": "Q4_K_M",
+  "opciones": {
+    "temperature": 0,
+    "seed": 2026,
+    "num_ctx": 2048,
+    "num_predict": 48
+  },
+  "catalogo": [
+    1,
+    1,
+    4,
+    2,
+    1
+  ],
+  "busqueda": [
+    "Q018",
+    "Q007",
+    "Q014",
+    "Q003",
+    "Q022",
+    "Q017"
+  ],
+  "reserva": [
+    "Q024",
+    "Q031",
+    "Q038",
+    "Q045",
+    "Q028",
+    "Q041"
+  ],
+  "presupuesto_por_metodo": 16
+}

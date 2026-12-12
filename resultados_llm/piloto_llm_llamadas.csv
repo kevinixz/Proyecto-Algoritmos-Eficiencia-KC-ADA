@@ -1,0 +1,2080 @@
+configuracion,opciones,pregunta,respuesta_esperada,respuesta_modelo,acierto,prompt
+C000000,0 0 0 0 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"4
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000000,0 0 0 0 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,21,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000000,0 0 0 0 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"roger
+",no,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000000,0 0 0 0 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000000,0 0 0 0 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000000,0 0 0 0 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000000,0 0 0 0 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000000,0 0 0 0 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,"7
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000001,0 0 0 0 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"4
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000001,0 0 0 0 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,21,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000001,0 0 0 0 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"roger
+",no,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000001,0 0 0 0 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000001,0 0 0 0 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000001,0 0 0 0 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,221,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000001,0 0 0 0 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000001,0 0 0 0 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"7
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000002,0 0 0 1 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"4
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000002,0 0 0 1 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,21,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000002,0 0 0 1 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"orrep
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000002,0 0 0 1 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000002,0 0 0 1 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000002,0 0 0 1 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000002,0 0 0 1 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000002,0 0 0 1 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,7,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000003,0 0 0 1 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"4
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000003,0 0 0 1 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"21
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000003,0 0 0 1 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"orrep
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000003,0 0 0 1 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000003,0 0 0 1 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000003,0 0 0 1 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000003,0 0 0 1 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000003,0 0 0 1 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"7
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000004,0 0 1 0 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  4
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000004,0 0 1 0 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  21
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000004,0 0 1 0 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"1. orerp
+",no,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000004,0 0 1 0 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,1. asac,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000004,0 0 1 0 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,1. XLIX,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000004,0 0 1 0 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000004,0 0 1 0 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,1. Océano Pacífico,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000004,0 0 1 0 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,"7
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000005,0 0 1 0 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  4
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000005,0 0 1 0 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  21
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000005,0 0 1 0 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"1. orerp
+",no,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000005,0 0 1 0 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,1. asac,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000005,0 0 1 0 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,1. XLIX,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000005,0 0 1 0 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000005,0 0 1 0 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,1. Océano Pacífico,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000005,0 0 1 0 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"7
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000006,0 0 1 1 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  4
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000006,0 0 1 1 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  21
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000006,0 0 1 1 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,1. orerp,no,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000006,0 0 1 1 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,1. asac,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000006,0 0 1 1 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,1. XLIX,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000006,0 0 1 1 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000006,0 0 1 1 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,1. Océano Pacífico,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000006,0 0 1 1 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,"7
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000007,0 0 1 1 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  4
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000007,0 0 1 1 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  21
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000007,0 0 1 1 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,1. orerp,no,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000007,0 0 1 1 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,1. asac,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000007,0 0 1 1 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,1. XLIX,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000007,0 0 1 1 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000007,0 0 1 1 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,1. Océano Pacífico,si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000007,0 0 1 1 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"1.  7
+",si,"Eres un asistente preciso y directo.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000008,0 1 0 0 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"4
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000008,0 1 0 0 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,21,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000008,0 1 0 0 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"roger
+",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000008,0 1 0 0 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000008,0 1 0 0 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000008,0 1 0 0 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000008,0 1 0 0 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000008,0 1 0 0 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,7,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000009,0 1 0 0 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"4
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000009,0 1 0 0 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,21,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000009,0 1 0 0 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"roger
+",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000009,0 1 0 0 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000009,0 1 0 0 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000009,0 1 0 0 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000009,0 1 0 0 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000009,0 1 0 0 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,7,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000010,0 1 0 1 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"4
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000010,0 1 0 1 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,21,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000010,0 1 0 1 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"roger
+",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000010,0 1 0 1 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000010,0 1 0 1 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000010,0 1 0 1 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000010,0 1 0 1 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000010,0 1 0 1 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,7,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000011,0 1 0 1 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,4,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000011,0 1 0 1 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,21,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000011,0 1 0 1 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"roger
+",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000011,0 1 0 1 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000011,0 1 0 1 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000011,0 1 0 1 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000011,0 1 0 1 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000011,0 1 0 1 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,7,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000012,0 1 1 0 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  Considera la operación matemática básica de suma.
+2.  Suma los números 2 y 2.
+3.  El resultado es 4.
+
+4.  4
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000012,0 1 1 0 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  7 multiplicado por 3 es igual a 21.
+
+2.  21
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000012,0 1 1 0 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"1. La palabra ""perro"" al revés es ""orrope"".
+",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000012,0 1 1 0 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,"1. La palabra ""casa"" al revés es ""asac"".
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000012,0 1 1 0 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,"1.  El número romano para 40 es XL.
+2.  El número romano para 9 es IX.
+3.  Por lo tanto, el número romano para 49 es XCIX.
+
+XLIX",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000012,0 1 1 0 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"1.  Calcula 13 x 10 = 130
+2.  Calcula 13 x 7 = 91
+3.  Suma los resultados: 130 + 91 = 221
+
+221",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000012,0 1 1 0 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,"1. El Océano Pacífico.
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000012,0 1 1 0 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,"1.  7
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000013,0 1 1 0 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  Considera la operación matemática básica de suma.
+2.  Suma los números 2 y 2.
+3.  El resultado es 4.
+
+4.  4
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000013,0 1 1 0 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1. Multiplica 7 por 3.
+2. 7 multiplicado por 3 es 21.
+
+21
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000013,0 1 1 0 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"1. La palabra ""perro"" tiene las siguientes letras: p-e-r-r-o.
+2. Al escribirla al revés, obtenemos: o-r-r-e-p.
+3.  Por lo tanto, la palabra ""perro"" escrita al revés",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000013,0 1 1 0 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,"1. La palabra es ""casa"".
+2. Al revés, se lee ""asac"".
+
+Respuesta: asac
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000013,0 1 1 0 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,"1.  El número romano para 49 se calcula sumando los valores de sus dígitos individuales.
+2.  40 = XL
+3.  9 = IX
+4.  Por lo tanto, 49 = XLIX
+
+XLIX
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000013,0 1 1 0 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"1. Multiplica 13 por 7: 13 * 7 = 91
+2. Multiplica 13 por 10: 13 * 10 = 130
+3. Suma los resultados: 91 + 130 = ",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000013,0 1 1 0 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,"1. El Océano Pacífico.
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000013,0 1 1 0 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"1. Una semana está definida como un período de siete días.
+Respuesta: 7",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000014,0 1 1 1 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  2 + 2 = 4
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000014,0 1 1 1 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1. 7 multiplicado por 3 es igual a 21.
+2. 21",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000014,0 1 1 1 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"1. perro
+",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000014,0 1 1 1 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,1.  asac,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000014,0 1 1 1 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,"1.  El número romano para 40 es XL.
+2.  El número romano para 9 es IX.
+3.  XLIX.",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000014,0 1 1 1 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"1.  13 x 7 = 91
+2.  13 x 10 = 130
+3.  130 - 91 = 39
+4.  39 + 13 = 52
+5.  52 + ",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000014,0 1 1 1 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,1. Océano Pacífico,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000014,0 1 1 1 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,1.  7,si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000015,0 1 1 1 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  Considera la operación de suma.
+2.  Suma 2 y 2.
+3.  El resultado es 4.
+
+4.
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000015,0 1 1 1 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  7 multiplicado por 3 es igual a 21.
+
+2.  21
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000015,0 1 1 1 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"1. La palabra es ""perro"".
+2. Al revés, se lee ""roverp"".
+",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000015,0 1 1 1 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,"1. Casa
+",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000015,0 1 1 1 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,"1.  El número romano para 40 es XL.
+2.  El número romano para 9 es IX.
+3.  XLIX.",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000015,0 1 1 1 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"1.  Multiplica 13 por 7: 13 * 7 = 91
+2.  Multiplica 13 por 10: 13 * 10 = 130
+3.  Suma los resultados: 91 + 13",no,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000015,0 1 1 1 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,"1. El Océano Pacífico.
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000015,0 1 1 1 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"1.  7
+",si,"Eres un asistente preciso y directo.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000016,1 0 0 0 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"4
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000016,1 0 0 0 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,"21
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000016,1 0 0 0 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"errorp
+",no,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000016,1 0 0 0 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000016,1 0 0 0 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000016,1 0 0 0 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000016,1 0 0 0 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000016,1 0 0 0 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,"7
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000017,1 0 0 0 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"4
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000017,1 0 0 0 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"21
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000017,1 0 0 0 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"error
+",no,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000017,1 0 0 0 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000017,1 0 0 0 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000017,1 0 0 0 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000017,1 0 0 0 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000017,1 0 0 0 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"7
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000018,1 0 0 1 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"4
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000018,1 0 0 1 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,"21
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000018,1 0 0 1 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"errorp
+",no,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000018,1 0 0 1 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000018,1 0 0 1 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000018,1 0 0 1 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000018,1 0 0 1 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000018,1 0 0 1 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,"7
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000019,1 0 0 1 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"4
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000019,1 0 0 1 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"21
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000019,1 0 0 1 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"errorp
+",no,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000019,1 0 0 1 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000019,1 0 0 1 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000019,1 0 0 1 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000019,1 0 0 1 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000019,1 0 0 1 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"7
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000020,1 0 1 0 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  4
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000020,1 0 1 0 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  21
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000020,1 0 1 0 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"1.  errorp
+",no,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000020,1 0 1 0 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,1.  asac,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000020,1 0 1 0 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,1. XLIX,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000020,1 0 1 0 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"1.  221
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000020,1 0 1 0 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,1. Océano Pacífico,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000020,1 0 1 0 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,"1.  7
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000021,1 0 1 0 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  4
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000021,1 0 1 0 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  21
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000021,1 0 1 0 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"1.  errop
+",no,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000021,1 0 1 0 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,1.  asac,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000021,1 0 1 0 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,1. XLIX,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000021,1 0 1 0 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"1.  221
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000021,1 0 1 0 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,"1. Océano Pacífico
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000021,1 0 1 0 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"1.  7
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000022,1 0 1 1 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  4
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000022,1 0 1 1 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1. 21
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000022,1 0 1 1 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,1.  errop,no,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000022,1 0 1 1 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,1.  asac,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000022,1 0 1 1 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,1. XLIX,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000022,1 0 1 1 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"1.  221
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000022,1 0 1 1 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,1. Océano Pacífico,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000022,1 0 1 1 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,1.  7,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000023,1 0 1 1 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  4
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000023,1 0 1 1 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  21
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000023,1 0 1 1 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,1.  errop,no,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000023,1 0 1 1 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,1.  asac,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000023,1 0 1 1 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,1. XLIX,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000023,1 0 1 1 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"1.  221
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000023,1 0 1 1 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,1. Océano Pacífico,si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000023,1 0 1 1 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"1.  7
+",si,"Eres un profesor que explica con claridad.
+Responde sin explicar el razonamiento.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000024,1 1 0 0 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,4,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000024,1 1 0 0 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,"21
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000024,1 1 0 0 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,Rorrope.,no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000024,1 1 0 0 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000024,1 1 0 0 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000024,1 1 0 0 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000024,1 1 0 0 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000024,1 1 0 0 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,7,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000025,1 1 0 0 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,4,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000025,1 1 0 0 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"21
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000025,1 1 0 0 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,Rorrope.,no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000025,1 1 0 0 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000025,1 1 0 0 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000025,1 1 0 0 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,221,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000025,1 1 0 0 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000025,1 1 0 0 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,7,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000026,1 1 0 1 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,4,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000026,1 1 0 1 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,21,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000026,1 1 0 1 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"error.
+",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000026,1 1 0 1 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000026,1 1 0 1 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000026,1 1 0 1 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000026,1 1 0 1 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000026,1 1 0 1 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,7,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000027,1 1 0 1 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,4,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000027,1 1 0 1 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,21,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000027,1 1 0 1 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,roger,no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000027,1 1 0 1 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,asac,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000027,1 1 0 1 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,XLIX,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000027,1 1 0 1 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"221
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000027,1 1 0 1 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,Océano Pacífico.,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000027,1 1 0 1 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,7,si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una sola línea.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000028,1 1 1 0 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"Aquí está la respuesta:
+
+1.  Considera el primer número, que es 2.
+2.  Considera el segundo número, que también es 2.
+3.  Suma los dos números juntos: 2 + 2 = 4.
+
+Respuesta: 4",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000028,1 1 1 0 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  Recordemos la multiplicación: 7 multiplicado por 3 significa sumar 7 a sí mismo tres veces.
+2.  7 + 7 + 7 = 21
+
+21
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000028,1 1 1 0 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"¡Claro! Aquí está la solución paso a paso:
+
+1.  La palabra es ""perro"".
+2.  Escribimos las letras de atrás hacia adelante.
+
+Por lo tanto, ""perro"" al revés es: **orrep**
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000028,1 1 1 0 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,"Aquí está la solución paso a paso:
+
+1.  La palabra es ""casa"".
+2.  Escriba la palabra al revés: ""asac""
+
+Respuesta: asac
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000028,1 1 1 0 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,"Aquí está la respuesta paso a paso:
+
+1.  **Comprender los números romanos:** Los números romanos utilizan letras para representar valores numéricos.
+    *   I = 1
+    *   V = 5
+    *   X = 10
+    *   L = 5",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000028,1 1 1 0 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"Aquí está la solución paso a paso:
+
+1.  Descomponemos 17 en (10 + 7).
+2.  Luego, multiplicamos 13 por cada parte:
+    *   13 × 10 = 130
+    *   13 ×",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000028,1 1 1 0 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,"Aquí está la respuesta, presentada paso a paso:
+
+1.  **Identificar la pregunta:** La pregunta es ""¿Cuál es el océano más grande?"".
+2.  **Considerar los océanos:** Hay cinco océanos en la Tierra: Pacífico, Atlántico, Índico, Ártico y Antárt",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000028,1 1 1 0 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,"1. Una semana se define tradicionalmente como siete días.
+2. Por lo tanto, una semana tiene siete días.
+
+7
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000029,1 1 1 0 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"Aquí está la solución, presentada paso a paso:
+
+1.  **Entendemos la suma:** La suma (indicada por el signo ""+"") significa agregar o combinar cantidades.
+2.  **Agregamos los números:** En este caso, estamos agregando 2 y 2.
+3.",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000029,1 1 1 0 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"Aquí está la solución paso a paso:
+
+1.  Multiplicamos 7 por 3.
+2.  7 multiplicado por 3 es igual a 21.
+
+Respuesta:
+21",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000029,1 1 1 0 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"¡Claro! Vamos a resolver este problema paso a paso:
+
+1.  **Entendemos el problema:** Necesitamos escribir la palabra ""perro"" de forma que las letras aparezcan en orden inverso al que están escritas originalmente. Esto se conoce como invertir una palabra o leerla al revés.",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000029,1 1 1 0 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,"¡Claro! Vamos a resolver este problema paso a paso:
+
+1.  **Entendemos el problema:** Necesitamos escribir la palabra ""casa"" de forma que las letras aparezcan en orden inverso al que están escritas originalmente. Esto se conoce como invertir una palabra o leerla al revés.
+
+",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000029,1 1 1 0 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,"¡Claro! Vamos a convertir el número 49 al sistema numérico romano paso a paso.
+
+1.  **Entendiendo los números romanos básicos:**
+    *   I = 1
+    *   V = 5
+    *   X = 10
+    *   L",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000029,1 1 1 0 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"Aquí está la solución paso a paso para calcular 13 x 17:
+
+1.  **Descomponemos 17:** Podemos descomponer 17 en (10 + 7).
+2.  **Multiplicamos por cada parte de 13:**
+    *   ",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000029,1 1 1 0 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,"¡Claro! Vamos a responder a esta pregunta paso a paso para asegurarnos de que entendemos la respuesta correctamente.
+
+1.  **¿Qué es un océano?** Un océano es una vasta extensión de agua salada que cubre gran parte de la superficie de nuestro planeta Tierra. Los océanos están interconect",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000029,1 1 1 0 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"Aquí está la respuesta, presentada paso a paso y revisada:
+
+1.  **Entendiendo la pregunta:** La pregunta nos pide determinar la cantidad de días que comprende una semana.
+2.  **Conocimiento básico:** Sabemos que una semana es un intervalo de tiempo estándar.
+3.  **",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+Revisa tu respuesta antes de enviarla.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000030,1 1 1 1 0,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  Considera la suma de dos unidades más otras dos unidades.
+2.  Dos unidades más dos unidades son cuatro unidades.
+
+4
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000030,1 1 1 1 0,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  Multiplica 7 por 3.
+2.  7 multiplicado por 3 es 21.
+
+21
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000030,1 1 1 1 0,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"1. La palabra ""perro"" tiene las siguientes letras: p-e-r-r-o.
+2. Al escribirla al revés, el orden de las letras es: o-r-r-e-p.
+3. Por lo tanto, la palabra ""perro"" escrita",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000030,1 1 1 1 0,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,"1. La palabra es ""casa"".
+2. Al revés sería ""asac"".
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000030,1 1 1 1 0,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,"1.  Primero, desglosamos 49 en sus componentes más simples utilizando los números romanos:
+    *   40 = XL
+    *   9 = IX
+
+2.  Luego, combinamos estos componentes para obtener el número romano de 49:
+    *   XLIX
+
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000030,1 1 1 1 0,¿Cuánto es 13 × 17? Responde solo con el número.,221,"1. Multiplica 13 por 7: 13 x 7 = 91
+2. Multiplica 13 por 10: 13 x 10 = 130
+3. Suma los resultados: 91 + 130 = ",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000030,1 1 1 1 0,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,"1. El océano más grande es el Océano Pacífico.
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000030,1 1 1 1 0,¿Cuántos días tiene una semana? Responde solo con el número.,7,"1. Una semana se define como un período de siete días.
+7",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé breve.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"
+C000031,1 1 1 1 1,¿Cuánto es 2 + 2? Responde solo con el número.,4,"1.  Comenzamos con el primer número, que es 2.
+2.  Luego, sumamos el segundo número, que también es 2.
+3.  2 + 2 = 4
+
+4.  4
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 2 + 2? Responde solo con el número.
+Respuesta:"
+C000031,1 1 1 1 1,¿Cuánto es 7 × 3? Responde solo con el número.,21,"1.  Considera la multiplicación como sumar repetidamente.
+2.  7 multiplicado por 3 significa sumar 7 a sí mismo 3 veces.
+3.  7 + 7 + 7 = 21
+
+21
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 7 × 3? Responde solo con el número.
+Respuesta:"
+C000031,1 1 1 1 1,"Escribe la palabra 'perro' al revés, solo la palabra.",orrep,"1. La palabra ""perro"" tiene las siguientes letras: p - e - r - r - o.
+2. Para escribirla al revés, necesitamos ordenar estas letras en orden inverso.
+3. Por lo tanto, la palabra ""perro"" escrita al revés es: orrerep.",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'perro' al revés, solo la palabra.
+Respuesta:"
+C000031,1 1 1 1 1,"Escribe la palabra 'casa' al revés, solo la palabra.",asac,"1. La palabra es ""casa"".
+2. Al escribirla al revés, obtenemos ""asac"".
+3. Respuesta: asac
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: Escribe la palabra 'casa' al revés, solo la palabra.
+Respuesta:"
+C000031,1 1 1 1 1,¿Cuál es el número romano para 49? Responde solo con el número romano.,XLIX,"1.  Primero, desglosamos el número 49 en sus componentes más simples utilizando los números romanos:
+    *   40 = XL
+    *   9 = IX
+
+2.  Luego, combinamos estos componentes para formar el número romano completo:
+    *   XLIX
+
+Res",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el número romano para 49? Responde solo con el número romano.
+Respuesta:"
+C000031,1 1 1 1 1,¿Cuánto es 13 × 17? Responde solo con el número.,221,"1.  Calcula 13 x 7: 13 * 7 = 91
+2.  Calcula 13 x 10: 13 * 10 = 130
+3.  Suma los resultados: 91 + 13",no,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuánto es 13 × 17? Responde solo con el número.
+Respuesta:"
+C000031,1 1 1 1 1,¿Cuál es el océano más grande? Responde solo con el nombre.,Pacífico,"1.  El océano más grande del mundo se mide por su volumen.
+2.  El océano más grande en términos de superficie es el Océano Pacífico.
+
+Océano Pacífico
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuál es el océano más grande? Responde solo con el nombre.
+Respuesta:"
+C000031,1 1 1 1 1,¿Cuántos días tiene una semana? Responde solo con el número.,7,"1. Una semana es una unidad de tiempo estándar.
+2. La definición común de una semana es un período de siete días.
+3. Por lo tanto, una semana tiene siete días.
+
+7
+",si,"Eres un profesor que explica con claridad.
+Piensa paso a paso y luego responde.
+Responde en una lista numerada.
+No agregues ninguna revisión adicional.
+Sé exacto.
+Pregunta: ¿Cuántos días tiene una semana? Responde solo con el número.
+Respuesta:"

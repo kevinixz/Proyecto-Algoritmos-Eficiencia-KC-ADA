@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b13"><title>Traza · Laboratorio de algoritmos</title><style>__ESTILO__</style></head>
+<body><a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div class="bar wrap"><a class="brand" href="index.html" aria-label="Traza, inicio"><i class="mark" aria-hidden="true"><b></b><b></b><b></b></i>Traza</a><nav aria-label="Principal"><a class="current" href="index.html" aria-current="page">Resumen</a><a href="#escala">Escala</a><a href="#textual">Prompts</a><a href="#mapa">Piloto</a><a href="#eficiencia">Eficiencia</a><a href="cuaderno.html#laboratorio">Laboratorio</a><a href="cuaderno.html#crudo">Auditoría</a></nav><a class="version" href="../panel/index.html">Panel V1</a></div></header>
+<main class="wrap" id="contenido">
+<div class="hero"><canvas id="terrain" aria-hidden="true"></canvas><div class="hero-copy"><p class="eyebrow"><i></i>Análisis y diseño de algoritmos</p>
+<h1>El espacio de<br><em>búsqueda.</em></h1><p class="subtitle">¿Qué algoritmo encuentra el mejor prompt cuando cada consulta cuenta?</p>
+<a class="action" href="#escala">Explorar el mapa</a></div><span class="figure-note">Relieve conceptual del espacio de búsqueda</span></div>
+<div class="stats" aria-label="Dimensiones del experimento"><article><span class="stat-icon" aria-hidden="true">∑</span><div><span>Corridas · experimento base</span><strong id="runs">—</strong></div></article><article><span class="stat-icon" aria-hidden="true">⊞</span><div><span>Mayor espacio · experimento base</span><strong id="space">—</strong></div></article><article><span class="stat-icon" aria-hidden="true">⟳</span><div><span>Semillas · experimento base</span><strong id="seeds">—</strong></div></article></div>
+__ESCALA__
+__EFICIENCIA__
+<section id="mapa" aria-labelledby="titulo-mapa">
+<div class="section-title"><div><p class="kicker">Explorador del catálogo</p><h2 id="titulo-mapa">Piloto de 32 prompts</h2></div></div>
+<p class="map-intro">Desde el centro, cada anillo añade una decisión al prompt. Las 32 hojas exteriores son las combinaciones de cinco categorías con dos opciones cada una.</p>
+<div class="map-grid"><article class="map-stage">
+<div class="map-head"><div><label for="map-method">Algoritmo</label><select id="map-method"></select></div><span id="map-sample"></span></div>
+<p id="map-explanation"></p><a id="map-edit-algorithm" href="cuaderno.html#laboratorio">Crear variante de este algoritmo</a>
+<svg id="tree" viewBox="-225 -218 450 436" role="img" aria-label="Árbol radial de cinco decisiones. Puedes seleccionar las hojas con el puntero o cambiar sus opciones en el inspector."></svg>
+<div class="key"><span>Catálogo</span><span>Evaluada</span><span>En el inspector</span><span id="map-survivor-key" hidden>Sobrevive a la ronda</span></div>
+<div class="transport"><button id="map-play" type="button">Reproducir</button><button id="map-back" type="button" aria-label="Paso anterior">−</button><button id="map-next" type="button" aria-label="Paso siguiente">+</button><label for="map-step" id="map-position">Paso</label><input id="map-step" type="range" min="0" value="0"></div>
+<p class="map-status" id="map-status"></p></article>
+<article class="inspector"><p class="kicker">Inspector de prompt</p><h3 id="map-config"></h3><p class="hint">Elige 0 o 1 en cada categoría para seguir otra ruta.</p><div id="map-slots"></div>
+<div class="experiment"><label for="example-question">Ejemplo del piloto</label><select id="example-question"></select><p id="history-caption"></p><pre id="recorded-answer"></pre><small>El verificador del piloto busca la respuesta esperada dentro del texto generado.</small>
+<details id="map-preview"><summary>Ver el prompt de este ejemplo</summary><pre id="map-prompt"></pre></details>
+<button type="button" id="make-proposal">Experimentar con una copia</button>
+<details id="proposal"><summary>Mis propuestas de prompt</summary>
+<label for="saved-prompts">Propuestas guardadas</label><select id="saved-prompts"></select>
+<label for="proposal-name">Nombre</label><input id="proposal-name" placeholder="Ej. Respuesta numérica breve">
+<label for="proposal-prompt">Prompt de prueba</label><textarea id="proposal-prompt" rows="9" placeholder="Escribe tus instrucciones y tu pregunta"></textarea>
+<label for="proposal-expected">Respuesta esperada (opcional)</label><input id="proposal-expected">
+<div class="proposal-actions"><button id="save-prompt" type="button">Guardar propuesta</button><button id="try-prompt" type="button">Probar con Ollama</button><button id="export-prompt" type="button">Descargar ensayo</button></div>
+<p class="hint">La prueba envía este texto a gemma3:4b en tu Ollama local. También puedes descargar el ensayo y ejecutarlo desde la carpeta del proyecto.</p><code id="prompt-command"></code>
+<p role="status" id="proposal-status"></p><pre id="live-answer" hidden></pre>
+</details></div>
+</article></div>
+<p class="footnote">El recorrido reproduce consultas del evaluador sintético. El inspector muestra el texto que el piloto local asigna a esa misma combinación.</p>
+</section>
+<div class="section-title" id="crecimiento"><h2>Experimento base · K=2 a 6</h2><a href="cuaderno.html#comparacion">Ver análisis completo</a></div><p class="hint">Gráficos de las 715 corridas del experimento base. Para ver el catálogo ampliado hasta K=20, abre <a href="#escala">Escala</a>.</p>
+<div class="grid"><article class="card chart-card"><div class="card-head"><div><p class="kicker">Crecimiento</p><h3>Costo de búsqueda</h3></div><label><span class="sr">Métrica del gráfico</span><select id="metric"><option value="consultas">Consultas</option><option value="tiempo">Tiempo (ms)</option></select></label></div>
+<p class="hint" id="chart-caption"></p><div id="plot"></div><div id="legend" aria-label="Series visibles"></div><details><summary>Ver valores por tamaño</summary><div class="scroll"><table id="values"></table></div></details></article>
+<article class="card policy"><p class="kicker">Presupuesto compartido</p><h3>Recuperación del óptimo</h3><p class="hint" id="budget"></p><div id="policies"></div><p class="footnote">Se cuenta cada corrida cuyo ganador iguala la precisión de la referencia exacta.</p><a href="cuaderno.html#presupuesto">Comparar políticas</a></article></div>
+<div class="section-title"><h2>Cuaderno de trabajo</h2></div>
+<div class="resources"><a href="cuaderno.html#teoria"><small>Método</small><strong>Complejidad y tiempos</strong><span>Contrasta T(n) con las mediciones.</span></a><a href="cuaderno.html#simulador"><small>Laboratorio</small><strong>Simulador de consultas</strong><span>Varía el catálogo y el presupuesto.</span></a><a href="cuaderno.html#crudo"><small>Auditoría</small><strong>Corridas por semilla</strong><span>Compara métodos sobre el mismo lote.</span></a></div>
+</main><footer class="wrap"><span>Traza · Laboratorio de algoritmos</span><a href="cuaderno.html#documentos">Documentación del proyecto</a></footer>
+<script id="dataset" type="application/json">__DATOS__</script><script>__SCRIPT__</script></body></html>

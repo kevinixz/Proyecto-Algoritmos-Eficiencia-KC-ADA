@@ -1,0 +1,22 @@
+{
+  "nombre": "crecimiento_base",
+  "familia": "independiente",
+  "categorias": 5,
+  "opciones_por_categoria": [2, 3, 4, 5, 6],
+  "instancias_busqueda": 8,
+  "instancias_reservadas": 16,
+  "semillas": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+  "semillas_peor_cota": [1, 2, 3, 4, 5],
+  "algoritmo_referencia": "enumeracion_uniforme",
+  "algoritmo_exacto_poda": "backtracking_cota_independiente",
+  "algoritmo_peor_cota": "backtracking_cota_generica",
+  "algoritmos_heuristicas": ["successive_halving", "busqueda_coordenadas"],
+  "comparacion_presupuesto": {
+    "opciones_por_categoria": 2,
+    "instancias_busqueda": 16,
+    "instancias_reservadas": 16,
+    "presupuesto_busqueda": 96,
+    "algoritmo_uniforme": "reparto_uniforme_limitado",
+    "algoritmo_adaptativo": "successive_halving"
+  }
+}

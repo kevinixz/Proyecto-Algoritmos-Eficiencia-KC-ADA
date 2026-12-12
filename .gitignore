@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+*.log
+tmp/
+cache_oraculo.json
+
+# Archivos generados localmente que no son evidencia del informe
+~$*.docx
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+node_modules/
+coverage/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+resultados/completo/

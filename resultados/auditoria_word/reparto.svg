@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#202124">Recuperación del óptimo con 30.720 consultas por política</text>
+<line x1="220" y1="70" x2="220" y2="430" stroke="#444746" stroke-width="2"/>
+<line x1="220" y1="430" x2="800" y2="430" stroke="#444746" stroke-width="2"/>
+<line x1="220.00" y1="70" x2="220.00" y2="430" stroke="#dadce0" stroke-width="1"/>
+<text x="220.00" y="454" text-anchor="middle" font-family="Arial" font-size="12" fill="#5f6368">0</text>
+<line x1="365.00" y1="70" x2="365.00" y2="430" stroke="#dadce0" stroke-width="1"/>
+<text x="365.00" y="454" text-anchor="middle" font-family="Arial" font-size="12" fill="#5f6368">0.840</text>
+<line x1="510.00" y1="70" x2="510.00" y2="430" stroke="#dadce0" stroke-width="1"/>
+<text x="510.00" y="454" text-anchor="middle" font-family="Arial" font-size="12" fill="#5f6368">1.680</text>
+<line x1="655.00" y1="70" x2="655.00" y2="430" stroke="#dadce0" stroke-width="1"/>
+<text x="655.00" y="454" text-anchor="middle" font-family="Arial" font-size="12" fill="#5f6368">2.520</text>
+<line x1="800.00" y1="70" x2="800.00" y2="430" stroke="#dadce0" stroke-width="1"/>
+<text x="800.00" y="454" text-anchor="middle" font-family="Arial" font-size="12" fill="#5f6368">3.360</text>
+<rect x="220" y="78.10" width="0.00" height="19.80" fill="#1f77b4" opacity="0.85"/>
+<text x="208" y="93.00" text-anchor="end" font-family="Arial" font-size="14" fill="#202124">Uniforme / por_categoria</text>
+<text x="228.00" y="93.00" text-anchor="start" font-family="Arial" font-size="13" fill="#202124">0</text>
+<rect x="220" y="114.10" width="0.00" height="19.80" fill="#d62728" opacity="0.85"/>
+<text x="208" y="129.00" text-anchor="end" font-family="Arial" font-size="14" fill="#202124">Halving pareado / por_categoria</text>
+<text x="228.00" y="129.00" text-anchor="start" font-family="Arial" font-size="13" fill="#202124">0</text>
+<rect x="220" y="150.10" width="0.00" height="19.80" fill="#2ca02c" opacity="0.85"/>
+<text x="208" y="165.00" text-anchor="end" font-family="Arial" font-size="14" fill="#202124">UCB1 / por_categoria</text>
+<text x="228.00" y="165.00" text-anchor="start" font-family="Arial" font-size="13" fill="#202124">0</text>
+<rect x="220" y="186.10" width="517.86" height="19.80" fill="#9467bd" opacity="0.85"/>
+<text x="208" y="201.00" text-anchor="end" font-family="Arial" font-size="14" fill="#202124">Búsqueda en haz / por_categoria</text>
+<text x="745.86" y="201.00" text-anchor="start" font-family="Arial" font-size="13" fill="#202124">3.000</text>
+<rect x="220" y="222.10" width="517.86" height="19.80" fill="#ff7f0e" opacity="0.85"/>
+<text x="208" y="237.00" text-anchor="end" font-family="Arial" font-size="14" fill="#202124">Genético / por_categoria</text>
+<text x="745.86" y="237.00" text-anchor="start" font-family="Arial" font-size="13" fill="#202124">3.000</text>
+<rect x="220" y="258.10" width="172.62" height="19.80" fill="#8c564b" opacity="0.85"/>
+<text x="208" y="273.00" text-anchor="end" font-family="Arial" font-size="14" fill="#202124">Uniforme / independiente</text>
+<text x="400.62" y="273.00" text-anchor="start" font-family="Arial" font-size="13" fill="#202124">1.000</text>
+<rect x="220" y="294.10" width="0.00" height="19.80" fill="#1f77b4" opacity="0.85"/>
+<text x="208" y="309.00" text-anchor="end" font-family="Arial" font-size="14" fill="#202124">Halving pareado / independiente</text>
+<text x="228.00" y="309.00" text-anchor="start" font-family="Arial" font-size="13" fill="#202124">0</text>
+<rect x="220" y="330.10" width="172.62" height="19.80" fill="#d62728" opacity="0.85"/>
+<text x="208" y="345.00" text-anchor="end" font-family="Arial" font-size="14" fill="#202124">UCB1 / independiente</text>
+<text x="400.62" y="345.00" text-anchor="start" font-family="Arial" font-size="13" fill="#202124">1.000</text>
+<rect x="220" y="366.10" width="0.00" height="19.80" fill="#2ca02c" opacity="0.85"/>
+<text x="208" y="381.00" text-anchor="end" font-family="Arial" font-size="14" fill="#202124">Búsqueda en haz / independiente</text>
+<text x="228.00" y="381.00" text-anchor="start" font-family="Arial" font-size="13" fill="#202124">0</text>
+<rect x="220" y="402.10" width="0.00" height="19.80" fill="#9467bd" opacity="0.85"/>
+<text x="208" y="417.00" text-anchor="end" font-family="Arial" font-size="14" fill="#202124">Genético / independiente</text>
+<text x="228.00" y="417.00" text-anchor="start" font-family="Arial" font-size="13" fill="#202124">0</text>
+<text x="510.0" y="496" text-anchor="middle" font-family="Arial" font-size="14" fill="#202124">Semillas con óptimo del lote (de 5)</text>
+<text x="28" y="250.0" text-anchor="middle" font-family="Arial" font-size="14" fill="#202124" transform="rotate(-90 28 250.0)">Política y familia</text>
+</svg>

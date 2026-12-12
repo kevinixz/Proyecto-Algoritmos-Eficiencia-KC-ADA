@@ -1,0 +1,829 @@
+{
+  "version": "textual-v1",
+  "algoritmo": "backtracking_caja_negra",
+  "modelo": "gemma3:4b",
+  "opciones_por_categoria": 2,
+  "preguntas_busqueda": [
+    "Q018",
+    "Q019"
+  ],
+  "preguntas_reservadas": [
+    "Q024",
+    "Q025"
+  ],
+  "presupuesto_busqueda": 64,
+  "consultas_busqueda": 64,
+  "hojas_evaluadas": 32,
+  "nodos_visitados": 63,
+  "ramas_podadas": 0,
+  "hojas_podadas": 0,
+  "completa": true,
+  "ganador": 20,
+  "opciones_ganador": [
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "aciertos_busqueda": 1,
+  "precision_reservada": 0.0,
+  "cota": "100 % para cualquier prefijo sin evaluar; sólo se poda al alcanzar 100 % medido",
+  "eventos": [
+    {
+      "tipo": "expansion",
+      "prefijo": [],
+      "cota": 1.0,
+      "mejor": null,
+      "consultas": 0
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0
+      ],
+      "cota": 1.0,
+      "mejor": null,
+      "consultas": 0
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": null,
+      "consultas": 0
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        0,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": null,
+      "consultas": 0
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": null,
+      "consultas": 0
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": true,
+      "consultas": 2
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 4
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.0,
+      "consultas": 4
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "aciertos": 1,
+      "total": 2,
+      "mejora": true,
+      "consultas": 6
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "aciertos": 1,
+      "total": 2,
+      "mejora": false,
+      "consultas": 8
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        0,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 8
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 8
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 10
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 12
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 12
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 14
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 16
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 16
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        1,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 16
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 16
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "aciertos": 1,
+      "total": 2,
+      "mejora": false,
+      "consultas": 18
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 20
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 20
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "aciertos": 1,
+      "total": 2,
+      "mejora": false,
+      "consultas": 22
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "aciertos": 1,
+      "total": 2,
+      "mejora": false,
+      "consultas": 24
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        1,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 24
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 24
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 26
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 28
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 28
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 30
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 32
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 32
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 32
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        0,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 32
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 32
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 34
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 36
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 36
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "aciertos": 1,
+      "total": 2,
+      "mejora": false,
+      "consultas": 38
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "aciertos": 1,
+      "total": 2,
+      "mejora": false,
+      "consultas": 40
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        0,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 40
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 40
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 42
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 44
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 44
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 46
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 48
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 48
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        1,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 48
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 48
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 50
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 52
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 52
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 54
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 56
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        1,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 56
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 56
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 58
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 60
+    },
+    {
+      "tipo": "expansion",
+      "prefijo": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "cota": 1.0,
+      "mejor": 0.5,
+      "consultas": 60
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 62
+    },
+    {
+      "tipo": "evaluacion",
+      "prefijo": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "aciertos": 0,
+      "total": 2,
+      "mejora": false,
+      "consultas": 64
+    }
+  ],
+  "llamadas": "llamadas_20261204T205527757108Z.jsonl",
+  "error": null
+}

@@ -1,0 +1,30 @@
+IMPLEMENTACIÓN REPRODUCIBLE | Búsqueda de configuraciones de prompts
+
+Requisitos: Python 3.12. Comandos desde la raíz de esta carpeta. El experimento principal es sintético, usa CPU y biblioteca estándar; no necesita pip, una clave, Colab, GPU ni Ollama.
+
+1. Ver el panel con las mediciones incluidas
+   python -B servir_panel_v2.py
+   Abrir http://127.0.0.1:8765/panel-v2/. El Cuaderno contiene las gráficas de la serie base y las corridas por semilla. Las mediciones y ejemplos guardados se ven sin modelo local. Los botones que solicitan una respuesta nueva sí requieren Ollama y gemma3:4b. Ctrl+C detiene el servidor.
+
+2. Repetir el experimento principal en una copia de trabajo
+   python -B ejecutar_auditoria_word.py
+   Genera resultados/auditoria_word/corridas.csv, eficiencias.csv, tiempo.svg, reparto.svg, asignaciones.json, evoluciones.json y entorno.txt. Diseño: N=3.840 configuraciones; n=30, 60, 90, 120, 150 en la familia por categoría; cinco semillas (2026–2030); la familia de coincidencia de tupla se mide en n=150. Se registran 270 ejecuciones. Algunas terminan al agotar su presupuesto: consultar la columna completa.
+   La validación compara consultas, aciertos, ganadores y referencia exacta. Los segundos dependen del equipo y no se esperan idénticos a los de la evidencia incluida.
+
+3. Regenerar los gráficos auxiliares y la interfaz tras repetir
+   python -B ejecutar_conteo_operaciones.py
+   python -B generar_analisis_renglones.py
+   python -B generar_panel.py
+   python -B generar_panel_v2.py
+   generar_panel_v2.py conserva la serie de escala disponible en resultados/escala.json. No hace falta volver a ejecutar esa serie larga para ver los resultados. El ensayo sintético base del Cuaderno se puede repetir por separado:
+   python -B ejecutar_experimento.py configuracion/experimento_crecimiento.json resultados
+   Esa serie varía el número de configuraciones N; es distinta del experimento principal, que varía las solicitudes n. La vista de deducciones usa HTML y los datos técnicos en resultados/auditoria_word/analisis_renglones.json.
+
+4. Verificación
+   python -B -m unittest discover -s pruebas -v
+   La prueba opcional de interacción del navegador en pruebas/verificar_panel_v2.cjs requiere Node.js, Playwright y Microsoft Edge; no es necesaria para el experimento. Si Playwright ya está instalado, ejecutar node pruebas/verificar_panel_v2.cjs. Las pruebas del simulador no requieren un modelo. No activar LIVE_OLLAMA para probar sólo el material archivado.
+
+5. Alcance y evidencias
+   El informe de entrega está en documentos/Informe técnico de prompts.docx. Las rutas que indica se leen desde la raíz de esta carpeta.
+   La evidencia principal es sintética. resultados/auditoria_word/corridas.csv mantiene N=3.840 y varía n. resultados/escala.csv y resultados/escala.json documentan el barrido complementario de N, con 16 solicitudes de búsqueda y 64 reservadas. Las otras series sintéticas archivadas tienen sus propios parámetros.
+   El piloto exploratorio con Ollama se conserva en resultados_textuales/comparacion_ollama_v1/ (protocolo, generaciones y resultados). Los demás ensayos con modelos se conservan por separado. Los registros pueden consultarse sin ejecutar inferencias. El banco del experimento principal es distinto de las 100 instancias usadas en la sustentación del curso.

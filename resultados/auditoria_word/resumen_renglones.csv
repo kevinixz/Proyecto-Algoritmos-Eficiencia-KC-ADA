@@ -1,0 +1,12 @@
+﻿Método,B,Nuevas,Reutilizadas,Instrucciones Python
+Enumeración,256,256,0,26786
+BT genérico,256,256,0,36732
+BT estructural,256,16,0,10786
+Halving,256,80,0,10378
+Coordenadas,256,80,80,16428
+Uniforme,64,64,0,7190
+Aleatorio,64,64,0,6952
+Halving pareado,64,64,0,7841
+UCB1,64,64,0,14121
+Búsqueda en haz,64,64,0,15577
+Genético,64,64,0,34797

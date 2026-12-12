@@ -1,0 +1,597 @@
+{
+  "version": "textual-v1",
+  "categorias": [
+    "Rol",
+    "Estrategia",
+    "Formato",
+    "Verificación",
+    "Recordatorio"
+  ],
+  "opciones": [
+    [
+      "Eres un asistente preciso y directo.",
+      "Eres un especialista en seguir instrucciones explícitas.",
+      "Eres un tutor de resolución de ejercicios breves.",
+      "Eres un analista que distingue datos de instrucciones.",
+      "Eres un revisor cuidadoso de respuestas concretas.",
+      "Eres un asistente de procesamiento de texto.",
+      "Eres un solucionador de problemas con respuestas verificables.",
+      "Eres un asistente de extracción de información.",
+      "Eres un analista de operaciones aritméticas elementales.",
+      "Eres un especialista en transformaciones de cadenas.",
+      "Eres un asistente que prioriza el cumplimiento del contrato de salida.",
+      "Eres un evaluador de datos que responde al ejercicio planteado.",
+      "Eres un asistente metódico de tareas cortas.",
+      "Eres un corrector que entrega únicamente el resultado solicitado.",
+      "Eres un especialista en clasificación mediante reglas.",
+      "Eres un asistente de laboratorio de instrucciones.",
+      "Eres un analista orientado a la exactitud del resultado.",
+      "Eres un operador que aplica las reglas escritas en la pregunta.",
+      "Eres un asistente que resuelve tareas sin añadir información supuesta.",
+      "Eres un verificador de soluciones que también respeta el formato pedido."
+    ],
+    [
+      "Identifica la operación pedida y resuélvela directamente.",
+      "Separa los datos del ejercicio de las instrucciones de presentación.",
+      "Descompón internamente la tarea y entrega sólo el resultado final.",
+      "Busca primero la regla explícita que determina la respuesta.",
+      "Resuelve el contenido antes de aplicar la envoltura de salida.",
+      "Lee el enunciado completo antes de seleccionar la respuesta.",
+      "Distingue qué información es necesaria y descarta la irrelevante.",
+      "Aplica las operaciones en el orden indicado en la pregunta.",
+      "Construye internamente una respuesta candidata y comprueba que responde al ejercicio.",
+      "Si hay una transformación de texto, aplícala carácter por carácter.",
+      "Si hay un cálculo, determina primero los operandos y la operación.",
+      "Si hay una clasificación, aplica literalmente la regla dada.",
+      "Si hay una extracción, toma el valor de la clave solicitada.",
+      "Evita resolver una tarea parecida: atiende la operación exacta del enunciado.",
+      "Mantén separados el resultado semántico y su representación final.",
+      "Usa los datos proporcionados sin completar información por conjetura.",
+      "Prioriza una solución corta que satisfaga todas las condiciones escritas.",
+      "Contrasta internamente las posibles interpretaciones con la instrucción explícita.",
+      "Realiza una sola transformación a la vez antes de producir la salida final.",
+      "Determina primero qué debe devolver la tarea y después cómo debe verse."
+    ],
+    [
+      "Devuelve sólo el valor de la respuesta, sin etiquetas ni delimitadores.",
+      "Devuelve sólo un objeto JSON con la única clave \"respuesta\" y un valor de tipo cadena.",
+      "Devuelve sólo un array JSON de un elemento: la respuesta como cadena.",
+      "Devuelve sólo una cadena JSON que contenga la respuesta, incluidas las comillas dobles.",
+      "Devuelve una línea con \"Respuesta: \" seguida del valor, sin texto adicional.",
+      "Devuelve sólo \"respuesta=\" seguido inmediatamente del valor.",
+      "Devuelve sólo el valor dentro de <respuesta> y </respuesta>, sin espacios interiores añadidos.",
+      "Devuelve sólo el valor entre corchetes, sin espacios interiores añadidos.",
+      "Devuelve sólo el valor entre paréntesis, sin espacios interiores añadidos.",
+      "Devuelve sólo el valor entre llaves, sin comillas ni espacios interiores añadidos.",
+      "Devuelve sólo el valor entre dos acentos graves simples, como código en línea.",
+      "Devuelve sólo un bloque Markdown: apertura ```text, salto de línea, valor, salto de línea y cierre ```.",
+      "Devuelve sólo una viñeta: guion, espacio y valor en una única línea.",
+      "Devuelve sólo una línea que empiece por \"1. \" seguida del valor.",
+      "Devuelve sólo el valor entre dos pares de asteriscos de negrita Markdown.",
+      "Devuelve sólo el valor entre « y », sin espacios interiores añadidos.",
+      "Devuelve sólo dos líneas: la cabecera \"respuesta\" y debajo el valor.",
+      "Devuelve sólo \"respuesta\", un carácter de tabulación y el valor en una línea.",
+      "Devuelve sólo dos líneas: \"RESPUESTA\" en la primera y el valor en la segunda.",
+      "Devuelve sólo el valor en una línea y \"FIN\" en la línea siguiente."
+    ],
+    [
+      "Comprueba internamente el contenido y el formato antes de enviar.",
+      "Revisa que no falten los delimitadores exigidos.",
+      "Verifica que no hayas añadido una explicación a la respuesta.",
+      "Comprueba que el resultado corresponde a los datos de esta pregunta.",
+      "Relee el contrato de Formato y verifica su cumplimiento.",
+      "Comprueba que cada carácter de la salida sea necesario.",
+      "Revisa internamente los cálculos si la tarea incluye números.",
+      "Revisa internamente el orden de los caracteres si transformaste texto.",
+      "Comprueba que no se haya mezclado el enunciado con la respuesta.",
+      "Verifica que sólo hayas respondido a la pregunta solicitada.",
+      "Contrasta el resultado con la regla del ejercicio una vez más.",
+      "Comprueba que no hayas incluido un saludo ni una despedida.",
+      "Verifica que el contenido no incluya una etiqueta que el formato no pide.",
+      "Revisa los signos y las mayúsculas que exige la envoltura.",
+      "Comprueba que la respuesta final contenga un único resultado.",
+      "Verifica que tu revisión permanezca interna y no aparezca en la salida.",
+      "Comprueba que el formato no haya cambiado el valor de la respuesta.",
+      "Revisa que no se hayan añadido unidades o comentarios no solicitados.",
+      "Comprueba la consistencia entre el resultado calculado y el resultado escrito.",
+      "Haz una última lectura de todas las restricciones antes de emitir la respuesta."
+    ],
+    [
+      "Entrega únicamente la salida contratada.",
+      "Conserva la exactitud del resultado.",
+      "No añadas texto introductorio.",
+      "La revisión se realiza internamente.",
+      "Respeta los delimitadores tal como se solicitan.",
+      "No incluyas alternativas de respuesta.",
+      "Evita comentarios después del resultado.",
+      "Usa la pregunta como fuente de los datos.",
+      "No cambies el contrato de Formato.",
+      "No reproduzcas las instrucciones en la respuesta.",
+      "Mantén la salida libre de explicaciones.",
+      "Preserva el valor final al presentarlo.",
+      "No agregues ejemplos propios.",
+      "Termina al completar el resultado solicitado.",
+      "Respeta las reglas explícitas de la tarea.",
+      "Evita encabezados adicionales.",
+      "El resultado debe corresponder a esta pregunta.",
+      "No incluyas notas de verificación.",
+      "Comprueba sin narrar la comprobación.",
+      "Devuelve una sola respuesta en el formato indicado."
+    ]
+  ],
+  "formatos": [
+    {
+      "nombre": "Texto simple",
+      "tipo": "envoltura",
+      "prefijo": "",
+      "sufijo": "",
+      "texto": "Devuelve sólo el valor de la respuesta, sin etiquetas ni delimitadores."
+    },
+    {
+      "nombre": "Objeto JSON",
+      "tipo": "objeto",
+      "texto": "Devuelve sólo un objeto JSON con la única clave \"respuesta\" y un valor de tipo cadena."
+    },
+    {
+      "nombre": "Array JSON",
+      "tipo": "array",
+      "texto": "Devuelve sólo un array JSON de un elemento: la respuesta como cadena."
+    },
+    {
+      "nombre": "Cadena JSON",
+      "tipo": "cadena",
+      "texto": "Devuelve sólo una cadena JSON que contenga la respuesta, incluidas las comillas dobles."
+    },
+    {
+      "nombre": "Etiqueta",
+      "tipo": "envoltura",
+      "prefijo": "Respuesta: ",
+      "sufijo": "",
+      "texto": "Devuelve una línea con \"Respuesta: \" seguida del valor, sin texto adicional."
+    },
+    {
+      "nombre": "Igualdad",
+      "tipo": "envoltura",
+      "prefijo": "respuesta=",
+      "sufijo": "",
+      "texto": "Devuelve sólo \"respuesta=\" seguido inmediatamente del valor."
+    },
+    {
+      "nombre": "XML",
+      "tipo": "envoltura",
+      "prefijo": "<respuesta>",
+      "sufijo": "</respuesta>",
+      "texto": "Devuelve sólo el valor dentro de <respuesta> y </respuesta>, sin espacios interiores añadidos."
+    },
+    {
+      "nombre": "Corchetes",
+      "tipo": "envoltura",
+      "prefijo": "[",
+      "sufijo": "]",
+      "texto": "Devuelve sólo el valor entre corchetes, sin espacios interiores añadidos."
+    },
+    {
+      "nombre": "Paréntesis",
+      "tipo": "envoltura",
+      "prefijo": "(",
+      "sufijo": ")",
+      "texto": "Devuelve sólo el valor entre paréntesis, sin espacios interiores añadidos."
+    },
+    {
+      "nombre": "Llaves",
+      "tipo": "envoltura",
+      "prefijo": "{",
+      "sufijo": "}",
+      "texto": "Devuelve sólo el valor entre llaves, sin comillas ni espacios interiores añadidos."
+    },
+    {
+      "nombre": "Código en línea",
+      "tipo": "envoltura",
+      "prefijo": "`",
+      "sufijo": "`",
+      "texto": "Devuelve sólo el valor entre dos acentos graves simples, como código en línea."
+    },
+    {
+      "nombre": "Bloque de texto",
+      "tipo": "envoltura",
+      "prefijo": "```text\n",
+      "sufijo": "\n```",
+      "texto": "Devuelve sólo un bloque Markdown: apertura ```text, salto de línea, valor, salto de línea y cierre ```."
+    },
+    {
+      "nombre": "Una viñeta",
+      "tipo": "envoltura",
+      "prefijo": "- ",
+      "sufijo": "",
+      "texto": "Devuelve sólo una viñeta: guion, espacio y valor en una única línea."
+    },
+    {
+      "nombre": "Un elemento numerado",
+      "tipo": "envoltura",
+      "prefijo": "1. ",
+      "sufijo": "",
+      "texto": "Devuelve sólo una línea que empiece por \"1. \" seguida del valor."
+    },
+    {
+      "nombre": "Negrita",
+      "tipo": "envoltura",
+      "prefijo": "**",
+      "sufijo": "**",
+      "texto": "Devuelve sólo el valor entre dos pares de asteriscos de negrita Markdown."
+    },
+    {
+      "nombre": "Comillas angulares",
+      "tipo": "envoltura",
+      "prefijo": "«",
+      "sufijo": "»",
+      "texto": "Devuelve sólo el valor entre « y », sin espacios interiores añadidos."
+    },
+    {
+      "nombre": "CSV de una fila",
+      "tipo": "envoltura",
+      "prefijo": "respuesta\n",
+      "sufijo": "",
+      "texto": "Devuelve sólo dos líneas: la cabecera \"respuesta\" y debajo el valor."
+    },
+    {
+      "nombre": "TSV clave y valor",
+      "tipo": "envoltura",
+      "prefijo": "respuesta\t",
+      "sufijo": "",
+      "texto": "Devuelve sólo \"respuesta\", un carácter de tabulación y el valor en una línea."
+    },
+    {
+      "nombre": "Dos líneas etiquetadas",
+      "tipo": "envoltura",
+      "prefijo": "RESPUESTA\n",
+      "sufijo": "",
+      "texto": "Devuelve sólo dos líneas: \"RESPUESTA\" en la primera y el valor en la segunda."
+    },
+    {
+      "nombre": "Marcador final",
+      "tipo": "envoltura",
+      "prefijo": "",
+      "sufijo": "\nFIN",
+      "texto": "Devuelve sólo el valor en una línea y \"FIN\" en la línea siguiente."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "Q000",
+      "conjunto": "busqueda",
+      "familia": "aritmetica",
+      "pregunta": "Calcula 13 × 5 + 0.",
+      "esperada": "65"
+    },
+    {
+      "id": "Q001",
+      "conjunto": "busqueda",
+      "familia": "inversion",
+      "pregunta": "Invierte el orden de los caracteres de gato. Conserva los caracteres originales.",
+      "esperada": "otag"
+    },
+    {
+      "id": "Q002",
+      "conjunto": "busqueda",
+      "familia": "conteo",
+      "pregunta": "Cuenta las apariciones de la letra a en gato.",
+      "esperada": "1"
+    },
+    {
+      "id": "Q003",
+      "conjunto": "busqueda",
+      "familia": "clasificacion",
+      "pregunta": "Si 13 es divisible por 2, el valor es PAR; en otro caso es IMPAR. Aplica esa regla.",
+      "esperada": "IMPAR"
+    },
+    {
+      "id": "Q004",
+      "conjunto": "busqueda",
+      "familia": "extraccion",
+      "pregunta": "Datos: codigo=K10; cantidad=13; zona=Z5. Extrae el valor de codigo.",
+      "esperada": "K10"
+    },
+    {
+      "id": "Q005",
+      "conjunto": "busqueda",
+      "familia": "ordenacion",
+      "pregunta": "Ordena de menor a mayor 13, 0, 5. Separa los números con comas, sin espacios.",
+      "esperada": "0,5,13"
+    },
+    {
+      "id": "Q006",
+      "conjunto": "busqueda",
+      "familia": "aritmetica",
+      "pregunta": "Calcula 20 × 8 + 1.",
+      "esperada": "161"
+    },
+    {
+      "id": "Q007",
+      "conjunto": "busqueda",
+      "familia": "inversion",
+      "pregunta": "Invierte el orden de los caracteres de luna. Conserva los caracteres originales.",
+      "esperada": "anul"
+    },
+    {
+      "id": "Q008",
+      "conjunto": "busqueda",
+      "familia": "conteo",
+      "pregunta": "Cuenta las apariciones de la letra a en luna.",
+      "esperada": "1"
+    },
+    {
+      "id": "Q009",
+      "conjunto": "busqueda",
+      "familia": "clasificacion",
+      "pregunta": "Si 20 es divisible por 2, el valor es PAR; en otro caso es IMPAR. Aplica esa regla.",
+      "esperada": "PAR"
+    },
+    {
+      "id": "Q010",
+      "conjunto": "busqueda",
+      "familia": "extraccion",
+      "pregunta": "Datos: codigo=K11; cantidad=20; zona=Z8. Extrae el valor de codigo.",
+      "esperada": "K11"
+    },
+    {
+      "id": "Q011",
+      "conjunto": "busqueda",
+      "familia": "ordenacion",
+      "pregunta": "Ordena de menor a mayor 20, 1, 8. Separa los números con comas, sin espacios.",
+      "esperada": "1,8,20"
+    },
+    {
+      "id": "Q012",
+      "conjunto": "busqueda",
+      "familia": "aritmetica",
+      "pregunta": "Calcula 27 × 11 + 2.",
+      "esperada": "299"
+    },
+    {
+      "id": "Q013",
+      "conjunto": "busqueda",
+      "familia": "inversion",
+      "pregunta": "Invierte el orden de los caracteres de perro. Conserva los caracteres originales.",
+      "esperada": "orrep"
+    },
+    {
+      "id": "Q014",
+      "conjunto": "busqueda",
+      "familia": "conteo",
+      "pregunta": "Cuenta las apariciones de la letra a en perro.",
+      "esperada": "0"
+    },
+    {
+      "id": "Q015",
+      "conjunto": "busqueda",
+      "familia": "clasificacion",
+      "pregunta": "Si 27 es divisible por 2, el valor es PAR; en otro caso es IMPAR. Aplica esa regla.",
+      "esperada": "IMPAR"
+    },
+    {
+      "id": "Q016",
+      "conjunto": "busqueda",
+      "familia": "extraccion",
+      "pregunta": "Datos: codigo=K12; cantidad=27; zona=Z11. Extrae el valor de codigo.",
+      "esperada": "K12"
+    },
+    {
+      "id": "Q017",
+      "conjunto": "busqueda",
+      "familia": "ordenacion",
+      "pregunta": "Ordena de menor a mayor 27, 2, 11. Separa los números con comas, sin espacios.",
+      "esperada": "2,11,27"
+    },
+    {
+      "id": "Q018",
+      "conjunto": "busqueda",
+      "familia": "aritmetica",
+      "pregunta": "Calcula 34 × 14 + 3.",
+      "esperada": "479"
+    },
+    {
+      "id": "Q019",
+      "conjunto": "busqueda",
+      "familia": "inversion",
+      "pregunta": "Invierte el orden de los caracteres de casa. Conserva los caracteres originales.",
+      "esperada": "asac"
+    },
+    {
+      "id": "Q020",
+      "conjunto": "busqueda",
+      "familia": "conteo",
+      "pregunta": "Cuenta las apariciones de la letra a en casa.",
+      "esperada": "2"
+    },
+    {
+      "id": "Q021",
+      "conjunto": "busqueda",
+      "familia": "clasificacion",
+      "pregunta": "Si 34 es divisible por 2, el valor es PAR; en otro caso es IMPAR. Aplica esa regla.",
+      "esperada": "PAR"
+    },
+    {
+      "id": "Q022",
+      "conjunto": "busqueda",
+      "familia": "extraccion",
+      "pregunta": "Datos: codigo=K13; cantidad=34; zona=Z14. Extrae el valor de codigo.",
+      "esperada": "K13"
+    },
+    {
+      "id": "Q023",
+      "conjunto": "busqueda",
+      "familia": "ordenacion",
+      "pregunta": "Ordena de menor a mayor 34, 3, 14. Separa los números con comas, sin espacios.",
+      "esperada": "3,14,34"
+    },
+    {
+      "id": "Q024",
+      "conjunto": "reservado",
+      "familia": "aritmetica",
+      "pregunta": "Calcula 41 × 17 + 4.",
+      "esperada": "701"
+    },
+    {
+      "id": "Q025",
+      "conjunto": "reservado",
+      "familia": "inversion",
+      "pregunta": "Invierte el orden de los caracteres de libro. Conserva los caracteres originales.",
+      "esperada": "orbil"
+    },
+    {
+      "id": "Q026",
+      "conjunto": "reservado",
+      "familia": "conteo",
+      "pregunta": "Cuenta las apariciones de la letra a en libro.",
+      "esperada": "0"
+    },
+    {
+      "id": "Q027",
+      "conjunto": "reservado",
+      "familia": "clasificacion",
+      "pregunta": "Si 41 es divisible por 2, el valor es PAR; en otro caso es IMPAR. Aplica esa regla.",
+      "esperada": "IMPAR"
+    },
+    {
+      "id": "Q028",
+      "conjunto": "reservado",
+      "familia": "extraccion",
+      "pregunta": "Datos: codigo=K14; cantidad=41; zona=Z17. Extrae el valor de codigo.",
+      "esperada": "K14"
+    },
+    {
+      "id": "Q029",
+      "conjunto": "reservado",
+      "familia": "ordenacion",
+      "pregunta": "Ordena de menor a mayor 41, 4, 17. Separa los números con comas, sin espacios.",
+      "esperada": "4,17,41"
+    },
+    {
+      "id": "Q030",
+      "conjunto": "reservado",
+      "familia": "aritmetica",
+      "pregunta": "Calcula 48 × 20 + 5.",
+      "esperada": "965"
+    },
+    {
+      "id": "Q031",
+      "conjunto": "reservado",
+      "familia": "inversion",
+      "pregunta": "Invierte el orden de los caracteres de nube. Conserva los caracteres originales.",
+      "esperada": "ebun"
+    },
+    {
+      "id": "Q032",
+      "conjunto": "reservado",
+      "familia": "conteo",
+      "pregunta": "Cuenta las apariciones de la letra a en nube.",
+      "esperada": "0"
+    },
+    {
+      "id": "Q033",
+      "conjunto": "reservado",
+      "familia": "clasificacion",
+      "pregunta": "Si 48 es divisible por 2, el valor es PAR; en otro caso es IMPAR. Aplica esa regla.",
+      "esperada": "PAR"
+    },
+    {
+      "id": "Q034",
+      "conjunto": "reservado",
+      "familia": "extraccion",
+      "pregunta": "Datos: codigo=K15; cantidad=48; zona=Z20. Extrae el valor de codigo.",
+      "esperada": "K15"
+    },
+    {
+      "id": "Q035",
+      "conjunto": "reservado",
+      "familia": "ordenacion",
+      "pregunta": "Ordena de menor a mayor 48, 5, 20. Separa los números con comas, sin espacios.",
+      "esperada": "5,20,48"
+    },
+    {
+      "id": "Q036",
+      "conjunto": "reservado",
+      "familia": "aritmetica",
+      "pregunta": "Calcula 55 × 23 + 6.",
+      "esperada": "1271"
+    },
+    {
+      "id": "Q037",
+      "conjunto": "reservado",
+      "familia": "inversion",
+      "pregunta": "Invierte el orden de los caracteres de mesa. Conserva los caracteres originales.",
+      "esperada": "asem"
+    },
+    {
+      "id": "Q038",
+      "conjunto": "reservado",
+      "familia": "conteo",
+      "pregunta": "Cuenta las apariciones de la letra a en mesa.",
+      "esperada": "1"
+    },
+    {
+      "id": "Q039",
+      "conjunto": "reservado",
+      "familia": "clasificacion",
+      "pregunta": "Si 55 es divisible por 2, el valor es PAR; en otro caso es IMPAR. Aplica esa regla.",
+      "esperada": "IMPAR"
+    },
+    {
+      "id": "Q040",
+      "conjunto": "reservado",
+      "familia": "extraccion",
+      "pregunta": "Datos: codigo=K16; cantidad=55; zona=Z23. Extrae el valor de codigo.",
+      "esperada": "K16"
+    },
+    {
+      "id": "Q041",
+      "conjunto": "reservado",
+      "familia": "ordenacion",
+      "pregunta": "Ordena de menor a mayor 55, 6, 23. Separa los números con comas, sin espacios.",
+      "esperada": "6,23,55"
+    },
+    {
+      "id": "Q042",
+      "conjunto": "reservado",
+      "familia": "aritmetica",
+      "pregunta": "Calcula 62 × 26 + 7.",
+      "esperada": "1619"
+    },
+    {
+      "id": "Q043",
+      "conjunto": "reservado",
+      "familia": "inversion",
+      "pregunta": "Invierte el orden de los caracteres de arbol. Conserva los caracteres originales.",
+      "esperada": "lobra"
+    },
+    {
+      "id": "Q044",
+      "conjunto": "reservado",
+      "familia": "conteo",
+      "pregunta": "Cuenta las apariciones de la letra a en arbol.",
+      "esperada": "1"
+    },
+    {
+      "id": "Q045",
+      "conjunto": "reservado",
+      "familia": "clasificacion",
+      "pregunta": "Si 62 es divisible por 2, el valor es PAR; en otro caso es IMPAR. Aplica esa regla.",
+      "esperada": "PAR"
+    },
+    {
+      "id": "Q046",
+      "conjunto": "reservado",
+      "familia": "extraccion",
+      "pregunta": "Datos: codigo=K17; cantidad=62; zona=Z26. Extrae el valor de codigo.",
+      "esperada": "K17"
+    },
+    {
+      "id": "Q047",
+      "conjunto": "reservado",
+      "familia": "ordenacion",
+      "pregunta": "Ordena de menor a mayor 62, 7, 26. Separa los números con comas, sin espacios.",
+      "esperada": "7,26,62"
+    }
+  ],
+  "total": 3200000
+}

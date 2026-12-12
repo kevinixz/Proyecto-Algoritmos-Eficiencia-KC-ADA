@@ -1,0 +1,18 @@
+{
+  "nombre": "piloto_llm",
+  "proveedor": "ollama",
+  "modelo": "gemma3:4b",
+  "preguntas": 8,
+  "total_configuraciones": 32,
+  "presupuesto": 256,
+  "consultas_nuevas": 256,
+  "consultas_reutilizadas": 0,
+  "tiempo_segundos": 299.9117122000316,
+  "mejor": {
+    "indice": 2,
+    "identificador": "C000002",
+    "opciones": "0 0 0 1 0",
+    "aciertos": 8,
+    "precision": 1.0
+  }
+}

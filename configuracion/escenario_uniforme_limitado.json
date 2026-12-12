@@ -1,0 +1,10 @@
+{
+  "nombre": "uniforme_limitado_96",
+  "semilla": 2026,
+  "familia": "independiente",
+  "opciones_por_categoria": [2, 2, 2, 2, 2],
+  "instancias_busqueda": 16,
+  "instancias_reservadas": 16,
+  "presupuesto_busqueda": 96,
+  "algoritmo": "reparto_uniforme_limitado"
+}

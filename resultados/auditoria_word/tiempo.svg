@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="540.0" y="34" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#202124">Tiempo de búsqueda con 3.840 configuraciones</text>
+<line x1="110" y1="70" x2="110" y2="398" stroke="#444746" stroke-width="2"/>
+<line x1="110" y1="398" x2="1050" y2="398" stroke="#444746" stroke-width="2"/>
+<line x1="110" y1="487.28" x2="1050" y2="487.28" stroke="#dadce0" stroke-width="1"/>
+<text x="98" y="492.28" text-anchor="end" font-family="Arial" font-size="12" fill="#5f6368">1.00e-04</text>
+<line x1="110" y1="386.42" x2="1050" y2="386.42" stroke="#dadce0" stroke-width="1"/>
+<text x="98" y="391.42" text-anchor="end" font-family="Arial" font-size="12" fill="#5f6368">1.00e-03</text>
+<line x1="110" y1="285.56" x2="1050" y2="285.56" stroke="#dadce0" stroke-width="1"/>
+<text x="98" y="290.56" text-anchor="end" font-family="Arial" font-size="12" fill="#5f6368">0.010</text>
+<line x1="110" y1="184.70" x2="1050" y2="184.70" stroke="#dadce0" stroke-width="1"/>
+<text x="98" y="189.70" text-anchor="end" font-family="Arial" font-size="12" fill="#5f6368">0.100</text>
+<line x1="110" y1="83.84" x2="1050" y2="83.84" stroke="#dadce0" stroke-width="1"/>
+<text x="98" y="88.84" text-anchor="end" font-family="Arial" font-size="12" fill="#5f6368">1.000</text>
+<line x1="110" y1="-17.02" x2="1050" y2="-17.02" stroke="#dadce0" stroke-width="1"/>
+<text x="98" y="-12.02" text-anchor="end" font-family="Arial" font-size="12" fill="#5f6368">10.0</text>
+<text x="110.00" y="424" text-anchor="middle" font-family="Arial" font-size="12" fill="#202124">30</text>
+<text x="345.00" y="424" text-anchor="middle" font-family="Arial" font-size="12" fill="#202124">60</text>
+<text x="580.00" y="424" text-anchor="middle" font-family="Arial" font-size="12" fill="#202124">90</text>
+<text x="815.00" y="424" text-anchor="middle" font-family="Arial" font-size="12" fill="#202124">120</text>
+<text x="1050.00" y="424" text-anchor="middle" font-family="Arial" font-size="12" fill="#202124">150</text>
+<text x="580.0" y="448" text-anchor="middle" font-family="Arial" font-size="14" fill="#202124">Solicitudes del lote (n)</text>
+<text x="28" y="234.0" text-anchor="middle" font-family="Arial" font-size="14" fill="#202124" transform="rotate(-90 28 234.0)">Mediana de cinco semillas (s, escala log)</text>
+<polyline points="110.00,164.17 345.00,134.83 580.00,118.09 815.00,102.91 1050.00,92.89" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<circle cx="110.00" cy="164.17" r="5" fill="#1f77b4"/>
+<circle cx="345.00" cy="134.83" r="5" fill="#1f77b4"/>
+<circle cx="580.00" cy="118.09" r="5" fill="#1f77b4"/>
+<circle cx="815.00" cy="102.91" r="5" fill="#1f77b4"/>
+<circle cx="1050.00" cy="92.89" r="5" fill="#1f77b4"/>
+<polyline points="110.00,161.38 345.00,131.64 580.00,115.41 815.00,102.05 1050.00,92.62" fill="none" stroke="#d62728" stroke-width="3"/>
+<circle cx="110.00" cy="161.38" r="5" fill="#d62728"/>
+<circle cx="345.00" cy="131.64" r="5" fill="#d62728"/>
+<circle cx="580.00" cy="115.41" r="5" fill="#d62728"/>
+<circle cx="815.00" cy="102.05" r="5" fill="#d62728"/>
+<circle cx="1050.00" cy="92.62" r="5" fill="#d62728"/>
+<polyline points="110.00,247.54 345.00,188.82 580.00,177.30 815.00,157.70 1050.00,144.09" fill="none" stroke="#2ca02c" stroke-width="3"/>
+<circle cx="110.00" cy="247.54" r="5" fill="#2ca02c"/>
+<circle cx="345.00" cy="188.82" r="5" fill="#2ca02c"/>
+<circle cx="580.00" cy="177.30" r="5" fill="#2ca02c"/>
+<circle cx="815.00" cy="157.70" r="5" fill="#2ca02c"/>
+<circle cx="1050.00" cy="144.09" r="5" fill="#2ca02c"/>
+<polyline points="110.00,239.96 345.00,223.45 580.00,223.86 815.00,226.49 1050.00,220.08" fill="none" stroke="#9467bd" stroke-width="3"/>
+<circle cx="110.00" cy="239.96" r="5" fill="#9467bd"/>
+<circle cx="345.00" cy="223.45" r="5" fill="#9467bd"/>
+<circle cx="580.00" cy="223.86" r="5" fill="#9467bd"/>
+<circle cx="815.00" cy="226.49" r="5" fill="#9467bd"/>
+<circle cx="1050.00" cy="220.08" r="5" fill="#9467bd"/>
+<polyline points="110.00,375.38 345.00,350.85 580.00,287.44 815.00,310.36 1050.00,299.68" fill="none" stroke="#ff7f0e" stroke-width="3"/>
+<circle cx="110.00" cy="375.38" r="5" fill="#ff7f0e"/>
+<circle cx="345.00" cy="350.85" r="5" fill="#ff7f0e"/>
+<circle cx="580.00" cy="287.44" r="5" fill="#ff7f0e"/>
+<circle cx="815.00" cy="310.36" r="5" fill="#ff7f0e"/>
+<circle cx="1050.00" cy="299.68" r="5" fill="#ff7f0e"/>
+<polyline points="110.00,228.68 345.00,227.74 580.00,236.87 815.00,233.45 1050.00,225.57" fill="none" stroke="#8c564b" stroke-width="3"/>
+<circle cx="110.00" cy="228.68" r="5" fill="#8c564b"/>
+<circle cx="345.00" cy="227.74" r="5" fill="#8c564b"/>
+<circle cx="580.00" cy="236.87" r="5" fill="#8c564b"/>
+<circle cx="815.00" cy="233.45" r="5" fill="#8c564b"/>
+<circle cx="1050.00" cy="225.57" r="5" fill="#8c564b"/>
+<polyline points="110.00,224.58 345.00,232.74 580.00,226.70 815.00,221.07 1050.00,223.63" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<circle cx="110.00" cy="224.58" r="5" fill="#1f77b4"/>
+<circle cx="345.00" cy="232.74" r="5" fill="#1f77b4"/>
+<circle cx="580.00" cy="226.70" r="5" fill="#1f77b4"/>
+<circle cx="815.00" cy="221.07" r="5" fill="#1f77b4"/>
+<circle cx="1050.00" cy="223.63" r="5" fill="#1f77b4"/>
+<polyline points="110.00,158.12 345.00,158.54 580.00,152.35 815.00,156.05 1050.00,156.23" fill="none" stroke="#704124" stroke-width="3"/>
+<circle cx="110.00" cy="158.12" r="5" fill="#704124"/>
+<circle cx="345.00" cy="158.54" r="5" fill="#704124"/>
+<circle cx="580.00" cy="152.35" r="5" fill="#704124"/>
+<circle cx="815.00" cy="156.05" r="5" fill="#704124"/>
+<circle cx="1050.00" cy="156.23" r="5" fill="#704124"/>
+<polyline points="110.00,164.17 345.00,133.80 580.00,116.04 815.00,103.44 1050.00,93.67" fill="none" stroke="#404040" stroke-width="3"/>
+<circle cx="110.00" cy="164.17" r="5" fill="#404040"/>
+<circle cx="345.00" cy="133.80" r="5" fill="#404040"/>
+<circle cx="580.00" cy="116.04" r="5" fill="#404040"/>
+<circle cx="815.00" cy="103.44" r="5" fill="#404040"/>
+<circle cx="1050.00" cy="93.67" r="5" fill="#404040"/>
+<line x1="110" y1="478" x2="136" y2="478" stroke="#1f77b4" stroke-width="4"/>
+<text x="144" y="483" font-family="Arial" font-size="13" fill="#202124">Enumeración</text>
+<line x1="235.2" y1="478" x2="261.2" y2="478" stroke="#d62728" stroke-width="4"/>
+<text x="269.2" y="483" font-family="Arial" font-size="13" fill="#202124">BT genérico</text>
+<line x1="360.4" y1="478" x2="386.4" y2="478" stroke="#2ca02c" stroke-width="4"/>
+<text x="394.4" y="483" font-family="Arial" font-size="13" fill="#202124">BT estructural</text>
+<line x1="507.2" y1="478" x2="533.2" y2="478" stroke="#9467bd" stroke-width="4"/>
+<text x="541.2" y="483" font-family="Arial" font-size="13" fill="#202124">Halving</text>
+<line x1="603.6" y1="478" x2="629.6" y2="478" stroke="#ff7f0e" stroke-width="4"/>
+<text x="637.6" y="483" font-family="Arial" font-size="13" fill="#202124">Coordenadas</text>
+<line x1="728.8000000000001" y1="478" x2="754.8000000000001" y2="478" stroke="#8c564b" stroke-width="4"/>
+<text x="762.8000000000001" y="483" font-family="Arial" font-size="13" fill="#202124">Uniforme</text>
+<line x1="832.4000000000001" y1="478" x2="858.4000000000001" y2="478" stroke="#1f77b4" stroke-width="4"/>
+<text x="866.4000000000001" y="483" font-family="Arial" font-size="13" fill="#202124">Aleatorio</text>
+<line x1="943.2" y1="478" x2="969.2" y2="478" stroke="#704124" stroke-width="4"/>
+<text x="977.2" y="483" font-family="Arial" font-size="13" fill="#202124">UCB1</text>
+<line x1="110" y1="500" x2="136" y2="500" stroke="#404040" stroke-width="4"/>
+<text x="144" y="505" font-family="Arial" font-size="13" fill="#202124">Lineal desde n=30</text>
+</svg>

@@ -1,0 +1,121 @@
+familia,semilla,serie,variante,consultas,hojas,etapas,ganador,aciertos,optimo,brecha,reserva
+por_categoria,2026,original,Haz W=1,30720,240,19,2272,47,48,1,28
+por_categoria,2026,original,Haz W=4,30720,240,7,2272,47,48,1,28
+por_categoria,2026,original,Haz W=8,30720,240,3,2275,46,48,2,27
+por_categoria,2026,original,Genético,30720,240,31,2272,47,48,1,28
+por_categoria,2026,original,Sin cruce,30720,240,26,2279,47,48,1,33
+por_categoria,2026,original,Sin élite,30720,240,22,2272,47,48,1,28
+por_categoria,2027,original,Haz W=1,30720,240,18,1651,46,48,2,34
+por_categoria,2027,original,Haz W=4,30720,240,5,1651,46,48,2,34
+por_categoria,2027,original,Haz W=8,30720,240,3,1653,44,48,4,38
+por_categoria,2027,original,Genético,30720,240,26,1651,46,48,2,34
+por_categoria,2027,original,Sin cruce,30720,240,28,1651,46,48,2,34
+por_categoria,2027,original,Sin élite,30720,240,22,1651,46,48,2,34
+por_categoria,2028,original,Haz W=1,30720,240,17,1853,50,50,0,27
+por_categoria,2028,original,Haz W=4,30720,240,5,1853,50,50,0,27
+por_categoria,2028,original,Haz W=8,30720,240,3,893,43,50,7,30
+por_categoria,2028,original,Genético,30720,240,26,1853,50,50,0,27
+por_categoria,2028,original,Sin cruce,30720,240,28,1853,50,50,0,27
+por_categoria,2028,original,Sin élite,30720,240,22,1853,50,50,0,27
+por_categoria,2029,original,Haz W=1,30720,240,19,2342,41,41,0,30
+por_categoria,2029,original,Haz W=4,30720,240,6,2342,41,41,0,30
+por_categoria,2029,original,Haz W=8,30720,240,3,2246,41,41,0,35
+por_categoria,2029,original,Genético,30720,240,24,2342,41,41,0,30
+por_categoria,2029,original,Sin cruce,30720,240,26,2342,41,41,0,30
+por_categoria,2029,original,Sin élite,30720,240,22,2342,41,41,0,30
+por_categoria,2030,original,Haz W=1,30720,240,19,606,39,39,0,14
+por_categoria,2030,original,Haz W=4,30720,240,8,606,39,39,0,14
+por_categoria,2030,original,Haz W=8,30720,240,3,622,38,39,1,18
+por_categoria,2030,original,Genético,30720,240,25,606,39,39,0,14
+por_categoria,2030,original,Sin cruce,30720,240,26,606,39,39,0,14
+por_categoria,2030,original,Sin élite,30720,240,21,590,38,39,1,14
+por_categoria,2031,nueva,Haz W=1,30720,240,20,873,51,51,0,27
+por_categoria,2031,nueva,Haz W=4,30720,240,7,873,51,51,0,27
+por_categoria,2031,nueva,Haz W=8,30720,240,3,825,48,51,3,28
+por_categoria,2031,nueva,Genético,30720,240,26,873,51,51,0,27
+por_categoria,2031,nueva,Sin cruce,30720,240,25,873,51,51,0,27
+por_categoria,2031,nueva,Sin élite,30720,240,23,873,51,51,0,27
+por_categoria,2032,nueva,Haz W=1,30720,240,19,983,44,47,3,26
+por_categoria,2032,nueva,Haz W=4,30720,240,6,983,44,47,3,26
+por_categoria,2032,nueva,Haz W=8,30720,240,3,991,45,47,2,27
+por_categoria,2032,nueva,Genético,30720,240,23,983,44,47,3,26
+por_categoria,2032,nueva,Sin cruce,30720,240,25,983,44,47,3,26
+por_categoria,2032,nueva,Sin élite,30720,240,22,983,44,47,3,26
+por_categoria,2033,nueva,Haz W=1,30720,240,19,1098,43,43,0,32
+por_categoria,2033,nueva,Haz W=4,30720,240,5,1098,43,43,0,32
+por_categoria,2033,nueva,Haz W=8,30720,240,3,1338,43,43,0,32
+por_categoria,2033,nueva,Genético,30720,240,26,1098,43,43,0,32
+por_categoria,2033,nueva,Sin cruce,30720,240,26,1098,43,43,0,32
+por_categoria,2033,nueva,Sin élite,30720,240,23,1098,43,43,0,32
+por_categoria,2034,nueva,Haz W=1,30720,240,18,2946,39,42,3,37
+por_categoria,2034,nueva,Haz W=4,30720,240,5,2946,39,42,3,37
+por_categoria,2034,nueva,Haz W=8,30720,240,3,3194,40,42,2,29
+por_categoria,2034,nueva,Genético,30720,240,28,2946,39,42,3,37
+por_categoria,2034,nueva,Sin cruce,30720,240,25,2954,41,42,1,30
+por_categoria,2034,nueva,Sin élite,30720,240,20,2946,39,42,3,37
+por_categoria,2035,nueva,Haz W=1,30720,240,19,1082,48,48,0,30
+por_categoria,2035,nueva,Haz W=4,30720,240,7,1082,48,48,0,30
+por_categoria,2035,nueva,Haz W=8,30720,240,3,1085,46,48,2,28
+por_categoria,2035,nueva,Genético,30720,240,26,1082,48,48,0,30
+por_categoria,2035,nueva,Sin cruce,30720,240,26,1082,48,48,0,30
+por_categoria,2035,nueva,Sin élite,30720,240,23,1082,48,48,0,30
+independiente,2026,original,Haz W=1,30720,240,19,6,1,2,1,0
+independiente,2026,original,Haz W=4,30720,240,7,6,1,2,1,0
+independiente,2026,original,Haz W=8,30720,240,3,6,1,2,1,0
+independiente,2026,original,Genético,30720,240,24,6,1,2,1,0
+independiente,2026,original,Sin cruce,30720,240,24,103,1,2,1,0
+independiente,2026,original,Sin élite,30720,240,21,6,1,2,1,0
+independiente,2027,original,Haz W=1,30720,240,19,207,1,2,1,0
+independiente,2027,original,Haz W=4,30720,240,8,193,1,2,1,0
+independiente,2027,original,Haz W=8,30720,240,3,323,1,2,1,0
+independiente,2027,original,Genético,30720,240,23,977,1,2,1,0
+independiente,2027,original,Sin cruce,30720,240,26,306,1,2,1,0
+independiente,2027,original,Sin élite,30720,240,21,151,1,2,1,0
+independiente,2028,original,Haz W=1,30720,240,21,41,1,2,1,0
+independiente,2028,original,Haz W=4,30720,240,6,1443,1,2,1,0
+independiente,2028,original,Haz W=8,30720,240,3,41,1,2,1,0
+independiente,2028,original,Genético,30720,240,24,788,1,2,1,1
+independiente,2028,original,Sin cruce,30720,240,27,41,1,2,1,0
+independiente,2028,original,Sin élite,30720,240,22,41,1,2,1,0
+independiente,2029,original,Haz W=1,30720,240,20,5,1,2,1,0
+independiente,2029,original,Haz W=4,30720,240,8,5,1,2,1,0
+independiente,2029,original,Haz W=8,30720,240,3,5,1,2,1,0
+independiente,2029,original,Genético,30720,240,22,189,1,2,1,0
+independiente,2029,original,Sin cruce,30720,240,25,65,1,2,1,0
+independiente,2029,original,Sin élite,30720,240,21,5,1,2,1,0
+independiente,2030,original,Haz W=1,30720,240,18,7,1,2,1,0
+independiente,2030,original,Haz W=4,30720,240,5,7,1,2,1,0
+independiente,2030,original,Haz W=8,30720,240,3,7,1,2,1,0
+independiente,2030,original,Genético,30720,240,25,7,1,2,1,0
+independiente,2030,original,Sin cruce,30720,240,27,7,1,2,1,0
+independiente,2030,original,Sin élite,30720,240,20,7,1,2,1,0
+independiente,2031,nueva,Haz W=1,30720,240,19,926,1,2,1,0
+independiente,2031,nueva,Haz W=4,30720,240,6,1113,1,2,1,0
+independiente,2031,nueva,Haz W=8,30720,240,3,1510,1,2,1,0
+independiente,2031,nueva,Genético,30720,240,23,60,1,2,1,0
+independiente,2031,nueva,Sin cruce,30720,240,26,115,1,2,1,0
+independiente,2031,nueva,Sin élite,30720,240,21,310,1,2,1,0
+independiente,2032,nueva,Haz W=1,30720,240,18,3,1,2,1,0
+independiente,2032,nueva,Haz W=4,30720,240,6,3,1,2,1,0
+independiente,2032,nueva,Haz W=8,30720,240,3,3,1,2,1,0
+independiente,2032,nueva,Genético,30720,240,21,136,1,2,1,0
+independiente,2032,nueva,Sin cruce,30720,240,24,82,1,2,1,0
+independiente,2032,nueva,Sin élite,30720,240,20,202,1,2,1,0
+independiente,2033,nueva,Haz W=1,30720,240,19,6,1,2,1,0
+independiente,2033,nueva,Haz W=4,30720,240,5,6,1,2,1,0
+independiente,2033,nueva,Haz W=8,30720,240,3,6,1,2,1,0
+independiente,2033,nueva,Genético,30720,240,22,53,1,2,1,0
+independiente,2033,nueva,Sin cruce,30720,240,26,6,1,2,1,0
+independiente,2033,nueva,Sin élite,30720,240,21,11,1,2,1,0
+independiente,2034,nueva,Haz W=1,30720,240,19,77,1,2,1,0
+independiente,2034,nueva,Haz W=4,30720,240,8,77,1,2,1,0
+independiente,2034,nueva,Haz W=8,30720,240,3,77,1,2,1,0
+independiente,2034,nueva,Genético,30720,240,24,103,1,2,1,0
+independiente,2034,nueva,Sin cruce,30720,240,26,124,1,2,1,0
+independiente,2034,nueva,Sin élite,30720,240,21,154,1,2,1,0
+independiente,2035,nueva,Haz W=1,30720,240,18,453,1,2,1,0
+independiente,2035,nueva,Haz W=4,30720,240,6,286,1,2,1,0
+independiente,2035,nueva,Haz W=8,30720,240,3,296,1,2,1,0
+independiente,2035,nueva,Genético,30720,240,23,86,1,2,1,0
+independiente,2035,nueva,Sin cruce,30720,240,25,327,1,2,1,0
+independiente,2035,nueva,Sin élite,30720,240,21,86,1,2,1,0
