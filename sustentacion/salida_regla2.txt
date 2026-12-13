@@ -1,0 +1,7 @@
+Nombre: Kevin Clavijo Lopez
+Grupo: G11
+Variante: Backtracking con temperatura | Regla 2
+Mejor configuración: {'rol': 5, 'estrategia': 2, 'formato': 0, 'estilo': 6, 'cierre': 3, 'temperatura': 0.0}
+Precisión en búsqueda (100 solicitudes): 15.0%
+Recorrido parcial
+Métricas: {'regla': 2, 'completa': False, 'hojas': 7, 'espacio': 98304, 'nodos': 18, 'ramas_podadas': 0, 'consultas_busqueda': 700, 'consultas_con_reserva': 800}
